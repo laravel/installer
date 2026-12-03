@@ -214,7 +214,7 @@ class PackageCommand extends Command
             }
         }
 
-        $configureCommand .= ' --installer-dir='.$directory;
+        $configureCommand .= ' --installer-dir='.escapeshellarg($directory);
 
         $configureProcess = $this->runCommands(
             [$configureCommand],
